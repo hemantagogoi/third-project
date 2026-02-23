@@ -1,0 +1,36 @@
+# Minimal requirements for College Question Paper Generator
+# Updated for Python 3.13 compatibility
+
+# Core Flask
+Flask==3.0.0
+Flask-SQLAlchemy==3.1.1
+Flask-Login==0.6.3
+Flask-Bcrypt==1.0.1
+Flask-Mail==0.9.1
+Flask-Caching==2.1.0
+Flask-WTF==1.2.1
+Flask-Migrate==4.0.5
+
+# Database
+SQLAlchemy==2.0.23
+alembic==1.12.1
+
+# Forms
+WTForms==3.1.1
+email-validator==2.1.0
+
+# Security
+bcrypt==4.1.2
+itsdangerous==2.1.2
+
+# PDF Generation (Optional - requires system libraries on Windows)
+# Uncomment if you have GTK/WeasyPrint dependencies installed
+# WeasyPrint==60.0
+# Flask-WeasyPrint==1.0.0
+
+# Utilities
+Pillow==10.1.0
+python-dateutil==2.8.2
+
+# For production
+gunicorn==21.2.0
